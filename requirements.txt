@@ -1,11 +1,11 @@
-setuptools
+setuptools>=65.0
+wheel
 fastapi==0.110.0
 uvicorn==0.27.1
 python-multipart==0.0.9
 pdfplumber==0.10.3
 google-generativeai==0.5.4
 python-dotenv==1.0.1
-pandas==1.5.3
-numpy==1.24.3
+pandas==2.0.3
 streamlit==1.32.2
 requests==2.31.0
