@@ -30,7 +30,7 @@ def score_resume(resume_text: str, job_description: str, api_key: str = None) ->
 
     genai.configure(api_key=key)
     model = genai.GenerativeModel(
-        "gemini-1.5-flash",
+        "gemini-1.5-flash-latest",
         generation_config=genai.GenerationConfig(temperature=0.1, max_output_tokens=1024),
     )
 
