@@ -16,7 +16,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-API_BASE = "https://ai-resume-screener-1-40oy.onrender.com"
+API_BASE = "https://ai-resume-screener-1-46oy.onrender.com"
 
 # ── Custom CSS ────────────────────────────────────────────────────────────────
 st.markdown("""
